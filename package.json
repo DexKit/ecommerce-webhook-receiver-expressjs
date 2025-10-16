@@ -1,0 +1,16 @@
+{
+  "name": "ecommerce-webhook-receiver-expressjs",
+  "version": "0.0.1",
+  "description": "DexKit ecommerce webhook receiver in express js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node ./src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
